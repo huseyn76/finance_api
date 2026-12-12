@@ -1,4 +1,4 @@
-# Book Tracker (FastAPI + aiosqlite, no ORM)
+# finance_api (FastAPI + aiosqlite, no ORM)
 
 ## Run it
 
